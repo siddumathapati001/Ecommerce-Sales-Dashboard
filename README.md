@@ -1,4 +1,7 @@
 # E-commerce Sales Performance Analysis
+## Dashboard Preview
+
+![Dashboard](images/dashboard.png)
 
 ## Objective
 
